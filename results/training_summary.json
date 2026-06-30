@@ -1,0 +1,11 @@
+{
+  "best_model_name": "XGBoost",
+  "best_hyperparameters": {
+    "regressor__max_depth": 4,
+    "regressor__n_estimators": 50
+  },
+  "cross_val_r2_mean": 0.9563321934515306,
+  "cross_val_r2_std": 0.013944010454898575,
+  "cross_val_mae_mean": 0.7311112907528876,
+  "tuning_completed_at": "2026-06-30T21:32:46.693523"
+}

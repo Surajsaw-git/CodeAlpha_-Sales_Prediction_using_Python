@@ -1,0 +1,31 @@
+{
+  "total_records": 200,
+  "total_features": 4,
+  "missing_values": 0,
+  "duplicates": 0,
+  "columns": [
+    "TV",
+    "Radio",
+    "Newspaper",
+    "Sales"
+  ],
+  "sales_stats": {
+    "mean": 14.0225,
+    "median": 12.9,
+    "min": 1.6,
+    "max": 27.0,
+    "std": 5.217456565710478
+  },
+  "missing_values_per_col": {
+    "TV": 0,
+    "Radio": 0,
+    "Newspaper": 0,
+    "Sales": 0
+  },
+  "feature_dtypes": {
+    "TV": "float64",
+    "Radio": "float64",
+    "Newspaper": "float64",
+    "Sales": "float64"
+  }
+}

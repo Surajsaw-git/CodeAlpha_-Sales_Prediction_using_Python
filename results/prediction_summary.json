@@ -1,0 +1,34 @@
+{
+    "total_predictions": 200,
+    "mean_actual": 14.0225,
+    "mean_predicted": 14.04068374633789,
+    "mae": 0.21207833051681518,
+    "rmse": 0.4909827577004271,
+    "sample_predictions": [
+        {
+            "Actual_Sales": 22.1,
+            "Predicted_Sales": 22.15999984741211,
+            "Error": -0.06
+        },
+        {
+            "Actual_Sales": 10.4,
+            "Predicted_Sales": 10.40999984741211,
+            "Error": -0.01
+        },
+        {
+            "Actual_Sales": 9.3,
+            "Predicted_Sales": 9.300000190734863,
+            "Error": 0.0
+        },
+        {
+            "Actual_Sales": 18.5,
+            "Predicted_Sales": 18.459999084472656,
+            "Error": 0.04
+        },
+        {
+            "Actual_Sales": 12.9,
+            "Predicted_Sales": 12.979999542236328,
+            "Error": -0.08
+        }
+    ]
+}
